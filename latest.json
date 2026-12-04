@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "package": "DevDigest-1.0.4.zip",
-  "sha256": "d18a1de924d2656db495509220fcc3643595634b9717ffbb254ea13bf9ae460b",
-  "notes": "修复动态列表滚动时卡片遮挡顶部筛选栏的问题"
+  "version": "1.0.5",
+  "package": "DevDigest-1.0.5.zip",
+  "sha256": "a02ea6c657a3cd06c82bbd6ab5cdd6743b1d721a0bc7b3a8b3eb9907b7f8249d",
+  "notes": "修复点击更新并重启后旧实例不退出的问题"
 }
