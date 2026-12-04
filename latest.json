@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "package": "DevDigest-1.0.0.zip",
-  "sha256": "2f1bbcad2e3ebbe212b1151d385f2b8b39389141dd8a49a070769a4083f66f11",
-  "notes": "v1.0.0：原生 macOS 液态玻璃工作台、一键配置 5 端 Agent 与状态栏检查更新"
+  "version": "1.0.1",
+  "package": "DevDigest-1.0.1.zip",
+  "sha256": "501761ae94b093726e927c26c042f9248ba3235576a1cc4a0153deaf130aaa9f",
+  "notes": "v1.0.1：修复应用图标外边框过大问题，适配 macOS 原生全出血图标比例"
 }
